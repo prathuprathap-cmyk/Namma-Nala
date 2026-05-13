@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Colors - Deep Teal/Canal Blue -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#0D5C73</color>
+    <color name="primaryDark">#083F52</color>
+    <color name="primaryLight">#1A8FAD</color>
+    <color name="accent">#F4A124</color>
+    <color name="accentLight">#FFD580</color>
+
+    <!-- Background and Surface -->
+    <color name="background">#F0F6F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surfaceVariant">#E4EEF2</color>
+
+    <!-- Status Colors -->
+    <color name="error">#C0392B</color>
+    <color name="errorLight">#FDECEA</color>
+    <color name="warning">#E67E22</color>
+    <color name="warningLight">#FEF3E2</color>
+    <color name="success">#1E8449</color>
+    <color name="successLight">#E8F5E9</color>
+    <color name="info">#1565C0</color>
+    <color name="infoLight">#E3F2FD</color>
+
+    <!-- Dashboard Card Colors -->
+    <color name="card_report">#FDECEA</color>
+    <color name="card_water">#E3F2FD</color>
+    <color name="card_maintenance">#FEF3E2</color>
+    <color name="card_silt">#F3E5F5</color>
+    <color name="card_map">#E8F5E9</color>
+
+    <!-- Icon accent colors -->
+    <color name="icon_report">#C0392B</color>
+    <color name="icon_water">#0D5C73</color>
+    <color name="icon_maintenance">#E67E22</color>
+    <color name="icon_silt">#7D3C98</color>
+    <color name="icon_map">#1E8449</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#1A2B35</color>
+    <color name="textSecondary">#4A6572</color>
+    <color name="textHint">#8FA8B2</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+
+    <!-- Divider and Border -->
+    <color name="divider">#D5E5EB</color>
+    <color name="border">#BDD4DC</color>
+</resources>

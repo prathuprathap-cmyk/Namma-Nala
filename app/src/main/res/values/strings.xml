@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">Namma Nala</string>
+    <string name="app_tagline">ನಮ್ಮ ನಾಲಾ</string>
+    <string name="dashboard_subtitle">Canal Health Monitor &amp; Community Guard</string>
+
+    <!-- Dashboard Cards -->
+    <string name="report_breach">Report\nBreach / Leak</string>
+    <string name="water_status">Water Status\nFeed</string>
+    <string name="maintenance">Maintenance\nTracker</string>
+    <string name="silt_alert">Silt &amp; Flow\nAlert</string>
+    <string name="canal_map">Canal Map\nView</string>
+
+    <!-- Report Activity -->
+    <string name="report_breach_title">Report a Breach</string>
+    <string name="location_label">📍 Current Location</string>
+    <string name="location_placeholder">Fetching GPS location…</string>
+    <string name="location_fetching">Detecting your position…</string>
+    <string name="description_label">Describe the Issue</string>
+    <string name="description_hint">E.g. large crack on the eastern bund, water seeping out…</string>
+    <string name="issue_type_label">Issue Type</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="capture_image">📷  Capture / Attach Photo</string>
+    <string name="photo_attached">✅  Photo attached</string>
+    <string name="report_success">Report submitted! Engineers have been notified.</string>
+    <string name="report_error_desc">Please add a description before submitting.</string>
+
+    <!-- Water Status -->
+    <string name="current_water_level">Current Water Level</string>
+    <string name="normal">NORMAL</string>
+    <string name="last_updated_water">Last updated: 5 mins ago</string>
+    <string name="recent_status">Recent Community Updates</string>
+    <string name="share_status">Share Your Status Update</string>
+    <string name="status_shared">Your update has been shared with the community!</string>
+
+    <!-- Maintenance -->
+    <string name="maintenance_title">Maintenance Schedule</string>
+    <string name="next_cleaning">Next Scheduled Cleaning</string>
+    <string name="next_cleaning_date">Oct 25, 2025</string>
+    <string name="last_cleaning">Last Cleaned</string>
+    <string name="last_cleaning_date">Sep 20, 2025</string>
+    <string name="maintenance_history">Maintenance History</string>
+    <string name="days_remaining">12 days remaining</string>
+
+    <!-- Silt Alert -->
+    <string name="current_silt_level">Current Silt Level</string>
+    <string name="moderate">MODERATE</string>
+    <string name="last_updated_silt">Last updated: 10 mins ago</string>
+    <string name="recent_alerts">Recent Silt Alerts</string>
+    <string name="log_silt">Log Silt Area</string>
+    <string name="silt_logged">Silt area logged and reported to engineers.</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to protect your canal</string>
+    <string name="email_label">Email / Mobile</string>
+    <string name="password_label">Password</string>
+    <string name="login_button">Sign In</string>
+    <string name="no_account">New farmer? Register here →</string>
+    <string name="login_failed">Invalid credentials. Please try again.</string>
+    <string name="forgot_password">Forgot password?</string>
+
+    <!-- Canal Map -->
+    <string name="canal_map_title">Canal Network Map</string>
+    <string name="map_legend_normal">Normal Flow</string>
+    <string name="map_legend_issue">Reported Issue</string>
+    <string name="map_legend_silt">Silt Alert</string>
+
+    <!-- Common -->
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="village_label">Nearest Village / Milestone</string>
+</resources>
